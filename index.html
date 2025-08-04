@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Casa del Pastel - Inicio</title>
+  <link rel="stylesheet" href="./assets/styles/styles.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="icon" href="./assets/img/favicon.ico" type="image/x-icon">
+  <style>
+    .producto img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+    .logo {
+      max-width: 240px;
+      height: auto;
+    }
+    .btn-principal {
+      background-color: #e58cbf;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 15px;
+    }
+    .btn-principal:hover {
+      background-color: #d075a7;
+    }
+    .testimonios blockquote {
+      font-style: italic;
+      color: #555;
+      margin: 20px auto;
+      max-width: 600px;
+    }
+    .redes-sociales img {
+      transition: transform 0.3s ease;
+    }
+    .redes-sociales img:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="nombre-pasteleria">
+    <div class="contenedor-header d-flex flex-column align-items-center text-center">
+      <a href="index.html">
+        <img src="./assets/img/logo.png" alt="Logo de La Casa del Pastel" class="logo" />
+      </a>
+      <div class="texto-header">
+        <h1>La Casa del Pastel</h1>
+        <p>Dulzura y elegancia en cada bocado</p>
+      </div>
+    </div>
+
+    <nav>
+      <ul class="menu d-flex justify-content-center flex-wrap">
+        <li><a href="./assets/pages/tienda.html">Tienda</a></li>
+        <li><a href="./assets/pages/galeria.html">Galería</a></li>
+        <li><a href="./assets/pages/sobre-nosotros.html">Sobre nosotros</a></li>
+        <li><a href="./assets/pages/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main-hero">
+    <section class="hero-banner text-center py-5 bg-light">
+      <h2>Bienvenidos a La Casa del Pastel</h2>
+      <p>Delicias artesanales hechas con pasión y los mejores ingredientes.</p>
+      <a href="#productos" class="btn-principal">Ver nuestras tortas</a>
+    </section>
+
+    <section id="productos" class="productos-destacados container my-5">
+      <h2 class="text-center mb-4">Nuestras Especialidades</h2>
+      <div class="row row-cols-1 row-cols-md-2 g-4">
+        <div class="col">
+          <article class="producto">
+            <img src="./assets/img/ChatGPT Image 14 jul 2025, 11_45_45 p.m..png" alt="Torta de cumpleaños" />
+            <h3 class="mt-2">Torta de cumpleaños</h3>
+            <p>Con la temática que más te guste, hecha a tu medida.</p>
+          </article>
+        </div>
+        <div class="col">
+          <article class="producto">
+            <img src="./assets/img/torta de caasamiento.png" alt="Torta de casamiento" />
+            <h3 class="mt-2">Torta de casamiento</h3>
+            <p>Creamos la torta de tus sueños con el diseño que desees.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonios text-center py-5 bg-light">
+      <h2>Lo que dicen nuestros clientes</h2>
+      <blockquote>
+        “La mejor pastelería de la ciudad. Las tortas que elijo siempre para todos los momentos de mi vida.”
+      </blockquote>
+      <cite>- Sofía L.</cite>
+    </section>
+
+    <section class="como-comprar container py-5">
+      <h2 class="mb-3">¿Cómo comprar tu torta?</h2>
+      <ol>
+        <li>Elegí tu torta favorita del catálogo.</li>
+        <li>Personalizá los sabores, rellenos y decoración.</li>
+        <li>Indicá la fecha y lugar de entrega.</li>
+        <li>Confirmá tu pedido y realizá el pago.</li>
+        <li>¡Recibí tu torta y disfrutá del momento!</li>
+      </ol>
+
+      <h2 class="mt-4">Lo que te ofrecemos</h2>
+      <ul>
+        <li>Tortas personalizadas para cumpleaños y eventos.</li>
+        <li>Tortas temáticas infantiles.</li>
+        <li>Tortas de boda y aniversarios.</li>
+        <li>Opciones veganas y sin gluten.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="text-center py-4">
+    <ul class="redes-sociales list-inline">
+      <li class="list-inline-item mx-2">
+        <a href="https://whatsapp.com/" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/img/WhatsApp.svg.webp" alt="WhatsApp" width="30">
+        </a>
+      </li>
+      <li class="list-inline-item mx-2">
+        <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/img/Instagram_logo_2016.svg.png" alt="Instagram" width="30">
+        </a>
+      </li>
+      <li class="list-inline-item mx-2">
+        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer">
+          <img src="./assets/img/Facebook_Logo_(2019).png" alt="Facebook" width="30">
+        </a>
+      </li>
+    </ul>
+  </footer>
+
+</body>
+</html>

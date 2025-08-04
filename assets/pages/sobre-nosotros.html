@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>La Casa del Pastel - Sobre Nosotros</title>
+  <link rel="stylesheet" href="../styles/styles.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <header class="encabezado text-center">
+    <a href="../../index.html">
+      <img src="../img/logo.png" alt="Logo de La Casa del Pastel" class="logo" />
+    </a>
+    <nav>
+      <ul class="menu">
+        <li><a href="../../index.html">Inicio</a></li>
+        <li><a href="./tienda.html">Tienda</a></li>
+        <li><a href="./galeria.html">Galería</a></li>
+        <li><a href="./sobre-nosotros.html" class="activo">Sobre Nosotros</a></li>
+        <li><a href="./contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container py-4">
+    <h2 class="text-center">Sobre Nosotros</h2>
+
+    <section class="presentacion my-4">
+      <p>
+        Bienvenidos a nuestro dulce rincón, donde cada pastel cuenta una historia.  
+        En <strong>La Casa del Pastel</strong>, no solo horneamos tortas, cupcakes y delicias artesanales:  
+        <em>creamos momentos memorables</em>.
+      </p>
+      <p>
+        Desde nuestras primeras recetas caseras hasta convertirnos en una pastelería reconocida por su estilo elegante y sabores únicos, siempre tuvimos una misión clara:  
+        <strong>endulzar la vida</strong> de las personas con calidad, amor y creatividad.
+      </p>
+    </section>
+
+    <section class="valores my-4">
+      <h3>¿Qué nos hace únicos?</h3>
+      <ul>
+        <li><strong>Diseños exclusivos:</strong> cada torta es única y hecha a medida.</li>
+        <li><strong>Ingredientes seleccionados:</strong> usamos productos frescos y de alta calidad.</li>
+        <li><strong>Pasión por lo que hacemos:</strong> el amor por la pastelería se nota en cada bocado.</li>
+        <li><strong>Atención personalizada:</strong> nos enfocamos en entender y cumplir tus deseos.</li>
+      </ul>
+    </section>
+
+    <section class="text-center mt-5">
+      <img src="../img/pasteleros1.jpg" alt="Nuestro equipo de pastelería" class="img-fluid rounded" style="max-width: 100%; height: auto;" />
+
+    </section>
+<section class="testimonios container text-center my-5">
+  <h2 class="mb-4">Testimonios</h2>
+  <div class="row row-cols-1 row-cols-md-3 g-4">
+    <div class="col">
+      <div class="card p-3 shadow-sm">
+        <p>"La torta fue un sueño. Gracias por hacer de mi cumpleaños algo inolvidable."</p>
+        <h6 class="mt-2 text-muted">– Florencia R.</h6>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card p-3 shadow-sm">
+        <p>"Excelente atención, entrega puntual y un sabor que enamora. ¡Recomendadísimos!"</p>
+        <h6 class="mt-2 text-muted">– Mauro T.</h6>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card p-3 shadow-sm">
+        <p>"Mi torta de casamiento fue tal como la soñaba. ¡Gracias por tanto detalle y dedicación!"</p>
+        <h6 class="mt-2 text-muted">– Daniela y Lucas</h6>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+  </main>
+<button id="btnArriba" title="Ir arriba">↑</button>
+
+<script>
+  const btn = document.getElementById("btnArriba");
+
+  window.onscroll = function () {
+    if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  };
+
+  btn.onclick = function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+</script>
+
+</body>
+</html>
+
+
